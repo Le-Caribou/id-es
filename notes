@@ -1,5 +1,13 @@
-Suite a l'enregistrement du live (il faut que je puisse rester appuyer sur la touche du live sur le stream deck pour save les segments sans faire de montage. 
+ supprimer le - copie du nom du profile streamdeck + mettre des icones sur les touches stream deck 
+
+Mettre un petit point rouge sur les case stream deck des stream en cours (en haut a gauche) et un point vert pour ceux prêt a monter
+
+Parfois le conteneur redémarre pour certaines raisons faire en sorte que les rec de lives soit tolérants à ça etqui puisse reprendre quand il coupe. 
+
+Suite a l'enregistrement du live (il faut que je puisse rester appuyer sur la touche du live sur le stream deck pour save les segments sans faire de montage.) 
 
 il faudrait refaire la bibliotèque video car ce n'est pas clair de tous avoir a la suite. Il faudrait pouvoir la trier. Et créer une partie dedier au rec de live. Faire des dossier par actrice ou par studio ....
 
 Pour les rec de live il faudrait que les couverture de dossier soit la photo du modèle ou une des miniature 
+
+donner la possibilitée de faire du montage sur les rec de live existant (avec le fonctionnement stream deck )
